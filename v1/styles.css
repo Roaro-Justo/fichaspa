@@ -101,3 +101,6 @@ table.zonas input{width:22px;height:22px;accent-color:var(--accent)}
 .enc{font-size:14px;line-height:1.45;border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:12px}
 .enc b{letter-spacing:.04em}
 @media print{#print .enc{font-size:10pt;border-color:#000}}
+
+.logo-band{background:#fff;text-align:center;padding:10px 12px 8px}
+.logo-band img{height:96px;width:auto;max-width:100%}
