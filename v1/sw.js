@@ -1,5 +1,5 @@
 /* FichaSpa v1 — service worker: cachea la app para uso sin internet */
-const CACHE = "fichaspa-v1.2"; // v1.1 usaba "fichaspa-v1.1"; un nombre nuevo obliga al iPad a descargar todo
+const CACHE = "fichaspa-v1.3"; // v1.2 usaba "fichaspa-v1.2"; un nombre nuevo obliga al iPad a descargar todo
 const FILES = ["./", "index.html", "styles.css", "data.js", "app.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, {cache: "reload"})))).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {

@@ -99,6 +99,8 @@ table.zonas input{width:22px;height:22px;accent-color:var(--accent)}
   @page{margin:14mm}
 }
 .enc{font-size:14px;line-height:1.45;border-bottom:2px solid var(--accent);padding-bottom:8px;margin-bottom:12px}
+.enc-logo{text-align:center;margin-bottom:6px}
+.enc-logo img{height:64px;width:auto;max-width:100%}
 .enc b{letter-spacing:.04em}
 @media print{#print .enc{font-size:10pt;border-color:#000}}
 

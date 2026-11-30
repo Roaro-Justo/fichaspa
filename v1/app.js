@@ -435,7 +435,8 @@ function cuidadosTexto(v) {
   const arr = s.post ? postLista(s.post) : POST_OPC.slice(0, 4).map((o) => o.l.replace("{n}", "___"));
   return arr.join(". ") + ". Realizar seguimiento en consulta en " + (s.seguimientoDias || "___") + " días.";
 }
-const encabezado = () => `<div class="enc"><b>${h(CFG.clinica.toUpperCase())}</b><br>${h(CFG.direccion)}${CFG.telefono ? " · Tel. " + h(CFG.telefono) : ""}${CFG.correo ? " · " + h(CFG.correo) : ""}</div>`;
+const logoSrc = () => { const im = document.querySelector(".logo-band img"); return im ? im.src : ""; };
+const encabezado = () => { const ls = logoSrc(); return `<div class="enc">${ls ? `<div class="enc-logo"><img src="${ls}" alt="Just Qi Studio"></div>` : ""}<b>${h(CFG.clinica.toUpperCase())}</b><br>${h(CFG.direccion)}${CFG.telefono ? " · Tel. " + h(CFG.telefono) : ""}${CFG.correo ? " · " + h(CFG.correo) : ""}</div>`; };
 
 async function vConsent(el, v, p, c) {
   if (c && c.firmado) {
